@@ -12166,21 +12166,7 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-10-09",
       "frozenOn": "2026-10-09",
-      "location": {
-        "path": [
-          {
-            "id": "u-ln2",
-            "name": "Freezer 1"
-          },
-          {
-            "id": "t-1",
-            "name": "Rack 1"
-          }
-        ],
-        "boxId": "umut-cell-box-5",
-        "position": "C1"
-      },
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-10-12T07:51:37.013Z",
       "addedBy": "Umut"
     },
@@ -16857,6 +16843,29 @@
       "by": "Umut",
       "purpose": "thaw",
       "notes": ""
+    },
+    {
+      "id": "w-mxeqwlpa",
+      "vialId": "v-mv4ye7g5-0",
+      "name": "HEK",
+      "from": {
+        "path": [
+          {
+            "id": "u-ln2",
+            "name": "Freezer 1"
+          },
+          {
+            "id": "t-1",
+            "name": "Rack 1"
+          }
+        ],
+        "boxId": "umut-cell-box-5",
+        "position": "C1"
+      },
+      "date": "2026-12-08",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
     }
   ],
   "settings": {
@@ -16883,7 +16892,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-11-30T12:20:00.783Z"
+    "savedAt": "2026-12-08T13:39:06.529Z"
   },
   "removedVialIds": [
     "v-205",

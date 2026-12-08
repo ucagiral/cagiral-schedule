@@ -13627,21 +13627,7 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-10-12",
       "frozenOn": "2026-10-12",
-      "location": {
-        "path": [
-          {
-            "id": "u-ln2",
-            "name": "Freezer 1"
-          },
-          {
-            "id": "t-1",
-            "name": "Rack 1"
-          }
-        ],
-        "boxId": "umut-cell-box-5",
-        "position": "I1"
-      },
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-10-12T14:44:36.680Z",
       "addedBy": "Umut"
     },
@@ -16866,6 +16852,29 @@
       "by": "Umut",
       "purpose": "thaw",
       "notes": ""
+    },
+    {
+      "id": "w-mxeqwogc",
+      "vialId": "v-mv5d5bk8-0",
+      "name": "LuCap35CR",
+      "from": {
+        "path": [
+          {
+            "id": "u-ln2",
+            "name": "Freezer 1"
+          },
+          {
+            "id": "t-1",
+            "name": "Rack 1"
+          }
+        ],
+        "boxId": "umut-cell-box-5",
+        "position": "I1"
+      },
+      "date": "2026-12-08",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
     }
   ],
   "settings": {
@@ -16892,7 +16901,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-08T13:39:06.529Z"
+    "savedAt": "2026-12-08T13:39:12.961Z"
   },
   "removedVialIds": [
     "v-205",

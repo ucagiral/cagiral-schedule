@@ -9860,21 +9860,7 @@
       "passage": "p14",
       "passageNumber": 14,
       "passageKind": "absolute",
-      "location": {
-        "path": [
-          {
-            "id": "u-ln2",
-            "name": "Freezer 1"
-          },
-          {
-            "id": "t-1",
-            "name": "Rack 1"
-          }
-        ],
-        "boxId": "b-umut-cells-4",
-        "position": "B7"
-      },
-      "status": "stored",
+      "status": "withdrawn",
       "importedFrom": "Cell Stocks UC -80.xlsx!UMUT -80!row 341",
       "dateUnknown": true
     },
@@ -16875,6 +16861,29 @@
       "by": "Umut",
       "purpose": "thaw",
       "notes": ""
+    },
+    {
+      "id": "w-mxg62x3z",
+      "vialId": "v-341",
+      "name": "HEK293T",
+      "from": {
+        "path": [
+          {
+            "id": "u-ln2",
+            "name": "Freezer 1"
+          },
+          {
+            "id": "t-1",
+            "name": "Rack 1"
+          }
+        ],
+        "boxId": "b-umut-cells-4",
+        "position": "B7"
+      },
+      "date": "2026-12-09",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
     }
   ],
   "settings": {
@@ -16901,7 +16910,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-08T13:39:12.961Z"
+    "savedAt": "2026-12-09T13:31:41.296Z"
   },
   "removedVialIds": [
     "v-205",

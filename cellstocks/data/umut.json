@@ -14159,8 +14159,8 @@
     },
     {
       "id": "v-mvtxdk9t-2",
-      "name": "HEK CuAdapt CuCl2 100",
-      "lineId": "l-hek-cuadapt-cucl2-100",
+      "name": "HEK CuAdapt CuCl2 200",
+      "lineId": "l-hek-cuadapt-cucl2-200",
       "passage": "60",
       "passageNumber": 60,
       "passageKind": "absolute",
@@ -16910,7 +16910,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-10T11:45:44.869Z"
+    "savedAt": "2026-12-10T11:56:25.346Z"
   },
   "removedVialIds": [
     "v-205",

@@ -14112,21 +14112,7 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-10-28",
       "frozenOn": "2026-10-28",
-      "location": {
-        "path": [
-          {
-            "id": "u-ln2",
-            "name": "Freezer 1"
-          },
-          {
-            "id": "t-1",
-            "name": "Rack 1"
-          }
-        ],
-        "boxId": "big-plasmid-box",
-        "position": "A1"
-      },
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-10-29T19:17:21.761Z",
       "addedBy": "Umut"
     },
@@ -16884,6 +16870,29 @@
       "by": "Umut",
       "purpose": "thaw",
       "notes": ""
+    },
+    {
+      "id": "w-mxhj1638",
+      "vialId": "v-mvtxdk9t-0",
+      "name": "HEK CuAdapt 0",
+      "from": {
+        "path": [
+          {
+            "id": "u-ln2",
+            "name": "Freezer 1"
+          },
+          {
+            "id": "t-1",
+            "name": "Rack 1"
+          }
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "A1"
+      },
+      "date": "2026-12-10",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
     }
   ],
   "settings": {
@@ -16910,7 +16919,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-10T11:56:25.346Z"
+    "savedAt": "2026-12-10T12:22:01.021Z"
   },
   "removedVialIds": [
     "v-205",

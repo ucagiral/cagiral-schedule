@@ -14152,21 +14152,7 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-10-28",
       "frozenOn": "2026-10-28",
-      "location": {
-        "path": [
-          {
-            "id": "u-ln2",
-            "name": "Freezer 1"
-          },
-          {
-            "id": "t-1",
-            "name": "Rack 1"
-          }
-        ],
-        "boxId": "big-plasmid-box",
-        "position": "A3"
-      },
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-10-29T19:17:21.761Z",
       "addedBy": "Umut"
     },
@@ -14206,21 +14192,7 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-10-28",
       "frozenOn": "2026-10-28",
-      "location": {
-        "path": [
-          {
-            "id": "u-ln2",
-            "name": "Freezer 1"
-          },
-          {
-            "id": "t-1",
-            "name": "Rack 1"
-          }
-        ],
-        "boxId": "big-plasmid-box",
-        "position": "A5"
-      },
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-10-29T19:17:21.761Z",
       "addedBy": "Umut"
     },
@@ -16893,6 +16865,52 @@
       "by": "Umut",
       "purpose": "thaw",
       "notes": ""
+    },
+    {
+      "id": "w-mxhj17da",
+      "vialId": "v-mvtxdk9t-2",
+      "name": "HEK CuAdapt CuCl2 200",
+      "from": {
+        "path": [
+          {
+            "id": "u-ln2",
+            "name": "Freezer 1"
+          },
+          {
+            "id": "t-1",
+            "name": "Rack 1"
+          }
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "A3"
+      },
+      "date": "2026-12-10",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
+    },
+    {
+      "id": "w-mxhj193s",
+      "vialId": "v-mvtxdk9t-4",
+      "name": "HEK CuAdapt CuSO4 200",
+      "from": {
+        "path": [
+          {
+            "id": "u-ln2",
+            "name": "Freezer 1"
+          },
+          {
+            "id": "t-1",
+            "name": "Rack 1"
+          }
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "A5"
+      },
+      "date": "2026-12-10",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
     }
   ],
   "settings": {
@@ -16919,7 +16937,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-10T12:22:01.021Z"
+    "savedAt": "2026-12-10T12:22:08.456Z"
   },
   "removedVialIds": [
     "v-205",

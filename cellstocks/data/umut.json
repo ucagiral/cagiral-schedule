@@ -15299,6 +15299,174 @@
       "status": "stored",
       "addedAt": "2026-11-23T13:31:17.315Z",
       "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxhl0u6a-0",
+      "name": "Huh7 ATP7B KO #24",
+      "lineId": "l-huh7-atp7b-ko-24",
+      "passage": "87",
+      "passageNumber": 87,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-10",
+      "frozenOn": "2026-12-10",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "b-umut-cells-4",
+        "position": "D2"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-10T13:17:43.236Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxhl0u6a-1",
+      "name": "Huh7 ATP7B KO #24",
+      "lineId": "l-huh7-atp7b-ko-24",
+      "passage": "87",
+      "passageNumber": 87,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-10",
+      "frozenOn": "2026-12-10",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "b-umut-cells-4",
+        "position": "D3"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-10T13:17:43.236Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxhl0u6a-2",
+      "name": "Huh7",
+      "lineId": "l-huh7",
+      "passage": "27",
+      "passageNumber": 27,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-10",
+      "frozenOn": "2026-12-10",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "b-umut-cells-4",
+        "position": "D7"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-10T13:17:43.236Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxhl0u6a-3",
+      "name": "Huh7",
+      "lineId": "l-huh7",
+      "passage": "27",
+      "passageNumber": 27,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-10",
+      "frozenOn": "2026-12-10",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "b-umut-cells-4",
+        "position": "D8"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-10T13:17:43.236Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxhl0u6a-4",
+      "name": "Huh7 3xFLAG",
+      "lineId": "l-huh7-3xflag",
+      "passage": "27",
+      "passageNumber": 27,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-10",
+      "frozenOn": "2026-12-10",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "umut-cell-box-5",
+        "position": "B7"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-10T13:17:43.236Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxhl0u6a-5",
+      "name": "Huh7 3xFLAG",
+      "lineId": "l-huh7-3xflag",
+      "passage": "27",
+      "passageNumber": 27,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-10",
+      "frozenOn": "2026-12-10",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "umut-cell-box-5",
+        "position": "B8"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-10T13:17:43.236Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxhl0u6a-6",
+      "name": "Huh7 YY1 OX",
+      "lineId": "l-huh7-yy1-ox",
+      "passage": "27",
+      "passageNumber": 27,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-10",
+      "frozenOn": "2026-12-10",
+      "location": {
+        "path": [
+          "u-ln2",
+          "rack-2"
+        ],
+        "boxId": "b-unnamed-box",
+        "position": "A6"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-10T13:17:43.236Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxhl0u6a-7",
+      "name": "Huh7 YY1 OX",
+      "lineId": "l-huh7-yy1-ox",
+      "passage": "27",
+      "passageNumber": 27,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-10",
+      "frozenOn": "2026-12-10",
+      "location": {
+        "path": [
+          "u-ln2",
+          "rack-2"
+        ],
+        "boxId": "b-unnamed-box",
+        "position": "A7"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-10T13:17:43.236Z",
+      "addedBy": "Umut"
     }
   ],
   "withdrawals": [
@@ -16937,7 +17105,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-10T12:22:08.456Z"
+    "savedAt": "2026-12-10T13:17:44.508Z"
   },
   "removedVialIds": [
     "v-205",

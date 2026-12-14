@@ -14152,9 +14152,23 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-10-28",
       "frozenOn": "2026-10-28",
-      "status": "withdrawn",
+      "status": "stored",
       "addedAt": "2026-10-29T19:17:21.761Z",
-      "addedBy": "Umut"
+      "addedBy": "Umut",
+      "location": {
+        "path": [
+          {
+            "id": "u-ln2",
+            "name": "Freezer 1"
+          },
+          {
+            "id": "t-1",
+            "name": "Rack 1"
+          }
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "A3"
+      }
     },
     {
       "id": "v-mvtxdk9t-3",
@@ -14192,9 +14206,23 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-10-28",
       "frozenOn": "2026-10-28",
-      "status": "withdrawn",
+      "status": "stored",
       "addedAt": "2026-10-29T19:17:21.761Z",
-      "addedBy": "Umut"
+      "addedBy": "Umut",
+      "location": {
+        "path": [
+          {
+            "id": "u-ln2",
+            "name": "Freezer 1"
+          },
+          {
+            "id": "t-1",
+            "name": "Rack 1"
+          }
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "A5"
+      }
     },
     {
       "id": "v-mvtxdk9t-5",
@@ -17105,7 +17133,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-14T07:43:00.113Z"
+    "savedAt": "2026-12-14T08:30:17.061Z"
   },
   "removedVialIds": [
     "v-205",

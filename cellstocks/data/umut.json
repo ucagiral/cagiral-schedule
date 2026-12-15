@@ -15519,15 +15519,7 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-12-15",
       "frozenOn": "2026-12-15",
-      "location": {
-        "path": [
-          "u-ln2",
-          "t-1"
-        ],
-        "boxId": "big-plasmid-box",
-        "position": "G1"
-      },
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-12-15T13:21:53.644Z",
       "addedBy": "Umut"
     },
@@ -15540,15 +15532,7 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-12-15",
       "frozenOn": "2026-12-15",
-      "location": {
-        "path": [
-          "u-ln2",
-          "t-1"
-        ],
-        "boxId": "big-plasmid-box",
-        "position": "G2"
-      },
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-12-15T13:21:53.644Z",
       "addedBy": "Umut"
     },
@@ -15561,15 +15545,7 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-12-15",
       "frozenOn": "2026-12-15",
-      "location": {
-        "path": [
-          "u-ln2",
-          "t-1"
-        ],
-        "boxId": "big-plasmid-box",
-        "position": "G3"
-      },
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-12-15T13:21:53.644Z",
       "addedBy": "Umut"
     },
@@ -17499,6 +17475,57 @@
       "by": "Umut",
       "purpose": "thaw",
       "notes": ""
+    },
+    {
+      "id": "w-mxoqew88",
+      "vialId": "v-mxoqdgq2-0",
+      "name": "Hek293T",
+      "from": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G1"
+      },
+      "date": "2026-12-15",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
+    },
+    {
+      "id": "w-mxoqexe9",
+      "vialId": "v-mxoqdgq2-1",
+      "name": "Hek293T",
+      "from": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G2"
+      },
+      "date": "2026-12-15",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
+    },
+    {
+      "id": "w-mxoqey96",
+      "vialId": "v-mxoqdgq2-2",
+      "name": "Hek293T",
+      "from": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G3"
+      },
+      "date": "2026-12-15",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
     }
   ],
   "settings": {
@@ -17525,7 +17552,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-15T13:22:57.158Z"
+    "savedAt": "2026-12-15T13:23:03.345Z"
   },
   "removedVialIds": [
     "v-205",

@@ -15509,6 +15509,195 @@
       "status": "stored",
       "addedAt": "2026-12-10T13:17:43.236Z",
       "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxoqdgq2-0",
+      "name": "Hek293T",
+      "lineId": "l-hek293t",
+      "passage": "14",
+      "passageNumber": 14,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-15",
+      "frozenOn": "2026-12-15",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G1"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-15T13:21:53.644Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxoqdgq2-1",
+      "name": "Hek293T",
+      "lineId": "l-hek293t",
+      "passage": "14",
+      "passageNumber": 14,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-15",
+      "frozenOn": "2026-12-15",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G2"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-15T13:21:53.644Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxoqdgq2-2",
+      "name": "Hek293T",
+      "lineId": "l-hek293t",
+      "passage": "14",
+      "passageNumber": 14,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-15",
+      "frozenOn": "2026-12-15",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G3"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-15T13:21:53.644Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxoqdgq2-3",
+      "name": "Hek293T",
+      "lineId": "l-hek293t",
+      "passage": "14",
+      "passageNumber": 14,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-15",
+      "frozenOn": "2026-12-15",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G4"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-15T13:21:53.644Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxoqdgq2-4",
+      "name": "Hek293T",
+      "lineId": "l-hek293t",
+      "passage": "14",
+      "passageNumber": 14,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-15",
+      "frozenOn": "2026-12-15",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G5"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-15T13:21:53.644Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxoqdgq2-5",
+      "name": "Hek293T",
+      "lineId": "l-hek293t",
+      "passage": "14",
+      "passageNumber": 14,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-15",
+      "frozenOn": "2026-12-15",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G6"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-15T13:21:53.644Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxoqdgq2-6",
+      "name": "Hek293T",
+      "lineId": "l-hek293t",
+      "passage": "14",
+      "passageNumber": 14,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-15",
+      "frozenOn": "2026-12-15",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G7"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-15T13:21:53.644Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxoqdgq2-7",
+      "name": "Hek293T",
+      "lineId": "l-hek293t",
+      "passage": "14",
+      "passageNumber": 14,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-15",
+      "frozenOn": "2026-12-15",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G8"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-15T13:21:53.644Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxoqdgq2-8",
+      "name": "Hek293T",
+      "lineId": "l-hek293t",
+      "passage": "14",
+      "passageNumber": 14,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-15",
+      "frozenOn": "2026-12-15",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G9"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-15T13:21:53.644Z",
+      "addedBy": "Umut"
     }
   ],
   "withdrawals": [
@@ -17147,7 +17336,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-15T13:21:35.564Z"
+    "savedAt": "2026-12-15T13:21:54.963Z"
   },
   "removedVialIds": [
     "v-205",

@@ -15815,6 +15815,27 @@
       "status": "stored",
       "addedAt": "2026-12-15T13:22:55.532Z",
       "addedBy": "Umut"
+    },
+    {
+      "id": "v-mxrkv57h-0",
+      "name": "LuCap35CR",
+      "lineId": "l-lucap35cr",
+      "passage": "14",
+      "passageNumber": 14,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-17",
+      "frozenOn": "2026-12-17",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "b-duzenle",
+        "position": "H7"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-17T13:10:59.358Z",
+      "addedBy": "Umut"
     }
   ],
   "withdrawals": [
@@ -17606,7 +17627,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-15T13:23:13.929Z"
+    "savedAt": "2026-12-17T13:11:01.061Z"
   },
   "removedVialIds": [
     "v-205",

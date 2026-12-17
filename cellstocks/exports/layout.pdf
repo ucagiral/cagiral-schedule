@@ -12,7 +12,7 @@ endobj
 << /Length 2956 >>
 stream
 BT /F2 20 Tf 40 781.89 Td (CAA Lab Stocks) Tj ET
-BT /F1 10 Tf 40 762.89 Td (Freezer layout · 2026-12-16) Tj ET
+BT /F1 10 Tf 40 762.89 Td (Freezer layout · 2026-12-17) Tj ET
 q 0.8 0.8 0.8 RG 0.5 w 40 758.39 m 555.28 758.39 l S Q
 BT /F2 13 Tf 40 735.39 Td (Where everything is) Tj ET
 BT /F2 11 Tf 46 718.54 Td (Liquid Nitrogen  \(-196 deg C · Left\)  ?  2 inside) Tj ET
@@ -40,7 +40,7 @@ BT /F1 9.5 Tf 74 412.24 Td (DUZENLE  ·  umut  ·  81/81 full) Tj ET
 BT /F1 9.5 Tf 74 398.47 Td (ONGOING  ·  umut  ·  75/81 full) Tj ET
 BT /F1 9.5 Tf 74 384.69 Td (UMUT CELLS -4-  ·  umut  ·  71/81 full) Tj ET
 BT /F1 9.5 Tf 74 370.92 Td (Umut Cell Box -5-  ·  umut  ·  74/81 full) Tj ET
-BT /F1 9.5 Tf 74 357.14 Td (Big Plasmid Box  ·  umut  ·  49/81 full) Tj ET
+BT /F1 9.5 Tf 74 357.14 Td (Big Plasmid Box  ·  umut  ·  48/81 full) Tj ET
 BT /F1 9.5 Tf 60 343.37 Td (Rack 2  ?  1 inside) Tj ET
 BT /F1 9.5 Tf 74 329.59 Td (Common Box #1  ·  umut  ·  11/81 full) Tj ET
 BT /F2 11 Tf 46 308.32 Td (Fridge 1  \(-20\)  ?  4 inside) Tj ET
@@ -4597,11 +4597,11 @@ endobj
 << /Type /Page /Parent 56 0 R /MediaBox [0 0 595.28 841.89] /Resources 3 0 R /Contents 38 0 R >>
 endobj
 40 0 obj
-<< /Length 10269 >>
+<< /Length 10167 >>
 stream
 BT /F2 16 Tf 40 785.89 Td (Big Plasmid Box) Tj ET
 BT /F1 10 Tf 40 768.69 Td (Freezer 1 ? Rack 1) Tj ET
-BT /F1 10 Tf 40 754.19 Td (umut  ·  49 of 81 slots full) Tj ET
+BT /F1 10 Tf 40 754.19 Td (umut  ·  48 of 81 slots full) Tj ET
 BT /F2 7.5 Tf 85 747.69 Td (1) Tj ET
 BT /F2 7.5 Tf 137 747.69 Td (2) Tj ET
 BT /F2 7.5 Tf 189 747.69 Td (3) Tj ET
@@ -4705,9 +4705,7 @@ q 0.93 0.95 0.98 rg 0.6 w 0.6 0.6 0.6 RG 478 607.69 52 34 re B Q
 BT /F1 5.4 Tf 480.5 632.69 Td (Du145) Tj ET
 BT /F2 5.4 Tf 480.5 610.69 Td (10) Tj ET
 BT /F2 7.5 Tf 46 587.69 Td (E) Tj ET
-q 0.93 0.95 0.98 rg 0.6 w 0.6 0.6 0.6 RG 62 573.69 52 34 re B Q
-BT /F1 5.4 Tf 64.5 598.69 Td (HN30CX) Tj ET
-BT /F2 5.4 Tf 64.5 576.69 Td (P8) Tj ET
+q 0.6 w 0.6 0.6 0.6 RG 62 573.69 52 34 re S Q
 q 0.93 0.95 0.98 rg 0.6 w 0.6 0.6 0.6 RG 114 573.69 52 34 re B Q
 BT /F1 5.4 Tf 116.5 598.69 Td (HN30CX) Tj ET
 BT /F2 5.4 Tf 116.5 576.69 Td (P8) Tj ET
@@ -5654,25 +5652,25 @@ xref
 0000220400 00000 n 
 0000232910 00000 n 
 0000233023 00000 n 
-0000243346 00000 n 
-0000243459 00000 n 
-0000249300 00000 n 
-0000249413 00000 n 
-0000254094 00000 n 
-0000254207 00000 n 
-0000258892 00000 n 
-0000259005 00000 n 
-0000263690 00000 n 
-0000263803 00000 n 
-0000268492 00000 n 
-0000268605 00000 n 
-0000273289 00000 n 
-0000273402 00000 n 
-0000278078 00000 n 
-0000278191 00000 n 
-0000278423 00000 n 
+0000243244 00000 n 
+0000243357 00000 n 
+0000249198 00000 n 
+0000249311 00000 n 
+0000253992 00000 n 
+0000254105 00000 n 
+0000258790 00000 n 
+0000258903 00000 n 
+0000263588 00000 n 
+0000263701 00000 n 
+0000268390 00000 n 
+0000268503 00000 n 
+0000273187 00000 n 
+0000273300 00000 n 
+0000277976 00000 n 
+0000278089 00000 n 
+0000278321 00000 n 
 trailer
 << /Size 58 /Root 57 0 R >>
 startxref
-278474
+278372
 %%EOF

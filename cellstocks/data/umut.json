@@ -15519,17 +15519,9 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-12-15",
       "frozenOn": "2026-12-15",
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-12-15T13:21:53.644Z",
-      "addedBy": "Umut",
-      "location": {
-        "path": [
-          "u-ln2",
-          "t-1"
-        ],
-        "boxId": "big-plasmid-box",
-        "position": "G1"
-      }
+      "addedBy": "Umut"
     },
     {
       "id": "v-mxoqdgq2-1",
@@ -17632,6 +17624,23 @@
       "by": "Umut",
       "purpose": "thaw",
       "notes": ""
+    },
+    {
+      "id": "w-mxxbjrp4",
+      "vialId": "v-mxoqdgq2-0",
+      "name": "Hek293T",
+      "from": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G1"
+      },
+      "date": "2026-12-21",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
     }
   ],
   "settings": {
@@ -17658,7 +17667,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-21T13:01:13.991Z"
+    "savedAt": "2026-12-21T13:36:51.965Z"
   },
   "removedVialIds": [
     "v-205",

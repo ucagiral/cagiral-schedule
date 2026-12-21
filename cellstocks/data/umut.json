@@ -14112,23 +14112,9 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-10-28",
       "frozenOn": "2026-10-28",
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-10-29T19:17:21.761Z",
-      "addedBy": "Umut",
-      "location": {
-        "path": [
-          {
-            "id": "u-ln2",
-            "name": "Freezer 1"
-          },
-          {
-            "id": "t-1",
-            "name": "Rack 1"
-          }
-        ],
-        "boxId": "big-plasmid-box",
-        "position": "A1"
-      }
+      "addedBy": "Umut"
     },
     {
       "id": "v-mvtxdk9t-1",
@@ -14166,23 +14152,9 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-10-28",
       "frozenOn": "2026-10-28",
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-10-29T19:17:21.761Z",
-      "addedBy": "Umut",
-      "location": {
-        "path": [
-          {
-            "id": "u-ln2",
-            "name": "Freezer 1"
-          },
-          {
-            "id": "t-1",
-            "name": "Rack 1"
-          }
-        ],
-        "boxId": "big-plasmid-box",
-        "position": "A3"
-      }
+      "addedBy": "Umut"
     },
     {
       "id": "v-mvtxdk9t-3",
@@ -14220,23 +14192,9 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-10-28",
       "frozenOn": "2026-10-28",
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-10-29T19:17:21.761Z",
-      "addedBy": "Umut",
-      "location": {
-        "path": [
-          {
-            "id": "u-ln2",
-            "name": "Freezer 1"
-          },
-          {
-            "id": "t-1",
-            "name": "Rack 1"
-          }
-        ],
-        "boxId": "big-plasmid-box",
-        "position": "A5"
-      }
+      "addedBy": "Umut"
     },
     {
       "id": "v-mvtxdk9t-5",
@@ -17641,6 +17599,75 @@
       "by": "Umut",
       "purpose": "thaw",
       "notes": ""
+    },
+    {
+      "id": "w-mxxbjtzr",
+      "vialId": "v-mvtxdk9t-0",
+      "name": "HEK CuAdapt 0",
+      "from": {
+        "path": [
+          {
+            "id": "u-ln2",
+            "name": "Freezer 1"
+          },
+          {
+            "id": "t-1",
+            "name": "Rack 1"
+          }
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "A1"
+      },
+      "date": "2026-12-21",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
+    },
+    {
+      "id": "w-mxxbjv29",
+      "vialId": "v-mvtxdk9t-2",
+      "name": "HEK CuAdapt CuCl2 200",
+      "from": {
+        "path": [
+          {
+            "id": "u-ln2",
+            "name": "Freezer 1"
+          },
+          {
+            "id": "t-1",
+            "name": "Rack 1"
+          }
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "A3"
+      },
+      "date": "2026-12-21",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
+    },
+    {
+      "id": "w-mxxbjw6h",
+      "vialId": "v-mvtxdk9t-4",
+      "name": "HEK CuAdapt CuSO4 200",
+      "from": {
+        "path": [
+          {
+            "id": "u-ln2",
+            "name": "Freezer 1"
+          },
+          {
+            "id": "t-1",
+            "name": "Rack 1"
+          }
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "A5"
+      },
+      "date": "2026-12-21",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
     }
   ],
   "settings": {
@@ -17667,7 +17694,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-21T13:36:51.965Z"
+    "savedAt": "2026-12-21T13:36:57.764Z"
   },
   "removedVialIds": [
     "v-205",

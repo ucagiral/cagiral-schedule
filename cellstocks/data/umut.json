@@ -15519,9 +15519,17 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-12-15",
       "frozenOn": "2026-12-15",
-      "status": "withdrawn",
+      "status": "stored",
       "addedAt": "2026-12-15T13:21:53.644Z",
-      "addedBy": "Umut"
+      "addedBy": "Umut",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "G1"
+      }
     },
     {
       "id": "v-mxoqdgq2-1",
@@ -17650,7 +17658,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-21T11:21:36.104Z"
+    "savedAt": "2026-12-21T13:01:13.991Z"
   },
   "removedVialIds": [
     "v-205",

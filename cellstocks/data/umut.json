@@ -15812,6 +15812,195 @@
       "status": "stored",
       "addedAt": "2026-12-17T13:10:59.358Z",
       "addedBy": "Umut"
+    },
+    {
+      "id": "v-my1ibvmc-0",
+      "name": "HN30",
+      "lineId": "l-hn30",
+      "passage": "p29",
+      "passageNumber": 29,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-24",
+      "frozenOn": "2026-12-24",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "I1"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-24T11:57:42.996Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-my1ibvmc-1",
+      "name": "HN30",
+      "lineId": "l-hn30",
+      "passage": "p29",
+      "passageNumber": 29,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-24",
+      "frozenOn": "2026-12-24",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "I2"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-24T11:57:42.996Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-my1ibvmc-2",
+      "name": "HN30",
+      "lineId": "l-hn30",
+      "passage": "p29",
+      "passageNumber": 29,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-24",
+      "frozenOn": "2026-12-24",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "I3"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-24T11:57:42.996Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-my1ibvmc-3",
+      "name": "HN30",
+      "lineId": "l-hn30",
+      "passage": "p29",
+      "passageNumber": 29,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-24",
+      "frozenOn": "2026-12-24",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "I4"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-24T11:57:42.996Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-my1ibvmc-4",
+      "name": "HN30",
+      "lineId": "l-hn30",
+      "passage": "p29",
+      "passageNumber": 29,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-24",
+      "frozenOn": "2026-12-24",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "I5"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-24T11:57:42.996Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-my1ibvmc-5",
+      "name": "HN30",
+      "lineId": "l-hn30",
+      "passage": "p29",
+      "passageNumber": 29,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-24",
+      "frozenOn": "2026-12-24",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "I6"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-24T11:57:42.996Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-my1ibvmc-6",
+      "name": "HN30",
+      "lineId": "l-hn30",
+      "passage": "p29",
+      "passageNumber": 29,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-24",
+      "frozenOn": "2026-12-24",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "I7"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-24T11:57:42.996Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-my1ibvmc-7",
+      "name": "HN30",
+      "lineId": "l-hn30",
+      "passage": "p29",
+      "passageNumber": 29,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-24",
+      "frozenOn": "2026-12-24",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "I8"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-24T11:57:42.996Z",
+      "addedBy": "Umut"
+    },
+    {
+      "id": "v-my1ibvmc-8",
+      "name": "HN30",
+      "lineId": "l-hn30",
+      "passage": "p29",
+      "passageNumber": 29,
+      "passageKind": "absolute",
+      "frozenRaw": "2026-12-24",
+      "frozenOn": "2026-12-24",
+      "location": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "I9"
+      },
+      "status": "stored",
+      "addedAt": "2026-12-24T11:57:42.996Z",
+      "addedBy": "Umut"
     }
   ],
   "withdrawals": [
@@ -17740,7 +17929,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-24T11:56:41.603Z"
+    "savedAt": "2026-12-24T11:57:45.779Z"
   },
   "removedVialIds": [
     "v-205",

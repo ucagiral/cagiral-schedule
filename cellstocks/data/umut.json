@@ -15162,15 +15162,7 @@
       "passageKind": "absolute",
       "frozenRaw": "2026-11-23",
       "frozenOn": "2026-11-23",
-      "location": {
-        "path": [
-          "u-ln2",
-          "t-1"
-        ],
-        "boxId": "big-plasmid-box",
-        "position": "D1"
-      },
-      "status": "stored",
+      "status": "withdrawn",
       "addedAt": "2026-11-23T13:31:17.315Z",
       "addedBy": "Umut"
     },
@@ -17903,6 +17895,23 @@
       "by": "Umut",
       "purpose": "thaw",
       "notes": ""
+    },
+    {
+      "id": "w-my1iuqpo",
+      "vialId": "v-mwtb0szn-0",
+      "name": "Du145",
+      "from": {
+        "path": [
+          "u-ln2",
+          "t-1"
+        ],
+        "boxId": "big-plasmid-box",
+        "position": "D1"
+      },
+      "date": "2026-12-24",
+      "by": "Umut",
+      "purpose": "thaw",
+      "notes": ""
     }
   ],
   "settings": {
@@ -17929,7 +17938,7 @@
   },
   "_meta": {
     "savedBy": "Umut",
-    "savedAt": "2026-12-24T11:57:45.779Z"
+    "savedAt": "2026-12-24T12:12:24.366Z"
   },
   "removedVialIds": [
     "v-205",

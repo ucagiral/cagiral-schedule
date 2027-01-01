@@ -3699,7 +3699,7 @@
       "title": "OX insert — PCR run",
       "category": "experiment",
       "type": "passive",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "~35–40 min on the block for a plasmid template. Unattended.",
       "group": "Cloning"
     },
@@ -3711,7 +3711,7 @@
       "title": "OX insert — PCR cleanup",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Spin-column cleanup so the product can go straight into tomorrow’s digest.",
       "group": "Cloning"
     },
@@ -3723,7 +3723,7 @@
       "title": "cDNA conversion",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "RNA already isolated — Umut confirmed, so no isolation step is scheduled. 60 min at 48 °C plus a 5 min 85 °C inactivation. Which samples these are was not stated: tagged with the generic qPCR-track group, retag if it belongs to another thread.",
       "group": "ATF3 qPCR"
     },
@@ -3735,7 +3735,7 @@
       "title": "qPCR plate set-up",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "The day before the run, as usual — the plate keeps in the fridge overnight and tomorrow stays light.",
       "group": "ATF3 qPCR"
     },
@@ -3747,7 +3747,7 @@
       "title": "Restriction digest set-up — 3 backbones + OX insert + SMARCA2 verification",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Five reactions in one sitting, Umut’s call: each backbone takes its own enzyme pair but they go on together. The OX insert joins them (its PCR product was cleaned up yesterday) and the SMARCA2 verification digest rides along, which is what he asked to have timed with the backbones.",
       "group": "Cloning"
     },
@@ -3759,7 +3759,7 @@
       "title": "Restriction digest — 1 h at 37 °C",
       "category": "experiment",
       "type": "passive",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Unattended. The oligo annealing, the gel casting and the qPCR run all sit inside it.",
       "group": "Cloning"
     },
@@ -3771,7 +3771,7 @@
       "title": "sh + KO oligos — annealing set-up",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Both oligo sets together: 95 °C 4 min, then 70 °C 10 min.",
       "group": "Cloning"
     },
@@ -3783,7 +3783,7 @@
       "title": "sh + KO oligos — slow cool to room temperature",
       "category": "experiment",
       "type": "passive",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "~2 h from the 70 °C block, entirely unattended.",
       "group": "Cloning"
     },
@@ -3795,7 +3795,7 @@
       "title": "Agarose gel — cast and solidify",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Cast inside the digest. Two gels are needed today — the verification/insert gel and the backbone gel after AP — so pour enough for both.",
       "group": "Cloning"
     },
@@ -3807,7 +3807,7 @@
       "title": "qPCR run",
       "category": "experiment",
       "type": "passive",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Yesterday’s plate. ~2 h on the instrument, ~5 min hands-on to load. Not treated as a booked slot — say if it is and it becomes an active block.",
       "group": "ATF3 qPCR"
     },
@@ -3819,7 +3819,7 @@
       "title": "AP treatment set-up — 3 backbones",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Umut’s standing rule, stated 27 Nov 2026: an oligo annealing always gets an AP treatment. Recorded as our value. The Tet-pLKO manual’s advice not to dephosphorylate is kept in protocols/cloning.md as the published disagreement, not as a reason to drop the step.",
       "group": "Cloning"
     },
@@ -3831,7 +3831,7 @@
       "title": "AP treatment — 1 h 37 °C + 20 min 80 °C",
       "category": "experiment",
       "type": "passive",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Standard Antarctic Phosphatase protocol. Backbones are gel-purified after it, as in the pLJC2 round.",
       "group": "Cloning"
     },
@@ -4085,7 +4085,7 @@
     }
   },
   "_meta": {
-    "lastModified": "2027-01-01T10:41:28.219Z",
+    "lastModified": "2027-01-01T10:41:39.340Z",
     "modifiedBy": "Umut iPhone 16 Plus"
   }
 }

@@ -3843,7 +3843,7 @@
       "title": "Load gel — SMARCA2 verification + OX insert digest",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Both read on the same gel; the OX insert band is the one that gets cut out.",
       "group": "pLJC2 — SART3/SMARCA2"
     },
@@ -3855,7 +3855,7 @@
       "title": "Gel run — verification + OX insert",
       "category": "experiment",
       "type": "passive",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "1% gel, ~40 min at 50 V.",
       "group": "pLJC2 — SART3/SMARCA2"
     },
@@ -4085,7 +4085,7 @@
     }
   },
   "_meta": {
-    "lastModified": "2027-01-01T10:41:39.340Z",
+    "lastModified": "2027-01-01T10:41:41.787Z",
     "modifiedBy": "Umut iPhone 16 Plus"
   }
 }

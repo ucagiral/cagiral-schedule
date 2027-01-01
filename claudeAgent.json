@@ -3675,7 +3675,7 @@
       "title": "Puromycin selection — medium change",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Selective medium is replaced every 2–3 days. Feed 1 of the week.",
       "group": "Virus prep"
     },
@@ -3687,7 +3687,7 @@
       "title": "OX insert — PCR set-up",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Runs first and alone: the OX route is PCR then restriction digest, so nothing downstream exists until the product does. ~15–20 min of set-up.",
       "group": "Cloning"
     },
@@ -4085,7 +4085,7 @@
     }
   },
   "_meta": {
-    "lastModified": "2027-01-01T10:41:23.525Z",
+    "lastModified": "2027-01-01T10:41:28.219Z",
     "modifiedBy": "Umut iPhone 16 Plus"
   }
 }

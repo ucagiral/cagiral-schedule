@@ -1334,7 +1334,7 @@
       "title": "Weekly meeting",
       "category": "meeting",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Recurring Friday meeting per schedule.md. No experiments during this time. Materialized as a calendar entry (2026-08-09 rule change) instead of an implicit rule.",
       "group": "Weekly meeting"
     },
@@ -3879,7 +3879,7 @@
       "title": "OX insert — gel extraction",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Kit recovery ~30% — a yield risk, not a timing one.",
       "group": "Cloning"
     },
@@ -3891,7 +3891,7 @@
       "title": "Load gel — the three cut backbones",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "After the AP step. A cut backbone that releases a filler or stuffer fragment has to be separated from it; this is where that happens.",
       "group": "Cloning"
     },
@@ -3903,7 +3903,7 @@
       "title": "Gel run — backbones",
       "category": "experiment",
       "type": "passive",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "",
       "group": "Cloning"
     },
@@ -3915,7 +3915,7 @@
       "title": "Backbones — excise and gel extraction",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Three backbones, one gel.",
       "group": "Cloning"
     },
@@ -3927,7 +3927,7 @@
       "title": "Ligation set-up — sh, KO and OX",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Three ligations plus a backbone-only negative control for each. Added, not on Umut’s list: a cloning that stops at the cut backbone is not finished, so the chain from here to the miniprep is scheduled.",
       "group": "Cloning"
     },
@@ -3939,7 +3939,7 @@
       "title": "Ligation — overnight at 16 °C",
       "category": "experiment",
       "type": "passive",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "The standing value since 30 Aug 2026. Continues past this grid’s 23:00 window.",
       "group": "Cloning"
     },
@@ -3951,7 +3951,7 @@
       "title": "Puromycin selection — medium change",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Feed 2 of the week, 2 days after the last.",
       "group": "Virus prep"
     },
@@ -4011,7 +4011,7 @@
       "title": "Puromycin selection — medium change",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Feed 3, before the weekly meeting. By now the untransduced control says whether selection is working.",
       "group": "Virus prep"
     },
@@ -4085,7 +4085,7 @@
     }
   },
   "_meta": {
-    "lastModified": "2027-01-01T10:41:54.906Z",
+    "lastModified": "2027-01-01T10:42:01.562Z",
     "modifiedBy": "Umut iPhone 16 Plus"
   }
 }

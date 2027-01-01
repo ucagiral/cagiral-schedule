@@ -3963,7 +3963,7 @@
       "title": "Transformation — sh, KO and OX",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Added, not on Umut’s list. Three ligations plus their negative controls: heat shock 30 s at 42 °C, 60 min SOC at 37 °C, then plating.",
       "group": "Cloning"
     },
@@ -3975,7 +3975,7 @@
       "title": "Transformation plates — 37 °C overnight",
       "category": "experiment",
       "type": "passive",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Colonies ready to pick tomorrow morning.",
       "group": "Cloning"
     },
@@ -3987,7 +3987,7 @@
       "title": "Pick colonies — sh, KO and OX",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Added, not on Umut’s list. Colonies into overnight culture for tomorrow’s miniprep.",
       "group": "Cloning"
     },
@@ -3999,7 +3999,7 @@
       "title": "Bacterial culture — overnight",
       "category": "experiment",
       "type": "passive",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "12–16 h at 37 °C shaking. Continues past this grid’s 23:00 window.",
       "group": "Cloning"
     },
@@ -4085,7 +4085,7 @@
     }
   },
   "_meta": {
-    "lastModified": "2027-01-01T10:41:49.361Z",
+    "lastModified": "2027-01-01T10:41:52.840Z",
     "modifiedBy": "Umut iPhone 16 Plus"
   }
 }

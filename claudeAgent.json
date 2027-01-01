@@ -3867,7 +3867,7 @@
       "title": "SMARCA2 verification — read the gel; excise the OX insert",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "The verification digest is read here and goes no further. The OX insert band is excised in the same handling.",
       "group": "pLJC2 — SART3/SMARCA2"
     },
@@ -4085,7 +4085,7 @@
     }
   },
   "_meta": {
-    "lastModified": "2027-01-01T10:41:52.840Z",
+    "lastModified": "2027-01-01T10:41:54.906Z",
     "modifiedBy": "Umut iPhone 16 Plus"
   }
 }

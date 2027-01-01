@@ -1360,7 +1360,7 @@
       "title": "Weekly meeting",
       "category": "meeting",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Recurring Friday meeting per schedule.md. No experiments during this time. Materialized as a calendar entry (2026-08-09 rule change) instead of an implicit rule.",
       "group": "Weekly meeting"
     },
@@ -1386,7 +1386,7 @@
       "title": "Weekly meeting",
       "category": "meeting",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Recurring Friday meeting per schedule.md. No experiments during this time. Materialized as a calendar entry (2026-08-09 rule change) instead of an implicit rule.",
       "group": "Weekly meeting"
     },
@@ -1412,7 +1412,7 @@
       "title": "Weekly meeting",
       "category": "meeting",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Recurring Friday meeting per schedule.md. No experiments during this time. Materialized as a calendar entry (2026-08-09 rule change) instead of an implicit rule.",
       "group": "Weekly meeting"
     },
@@ -4023,7 +4023,7 @@
       "title": "Miniprep — sh, KO and OX clones",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Added, not on Umut’s list. Spin-column miniprep, 30–45 min.",
       "group": "Cloning"
     },
@@ -4035,7 +4035,7 @@
       "title": "Clones to sequencing",
       "category": "experiment",
       "type": "active",
-      "status": "pending",
+      "status": "cancelled",
       "notes": "Added, not on Umut’s list. Sequencing is the verification that matters for an annealed-oligo clone — a correct-size band says nothing about the insert. Data back the next business day.",
       "group": "Cloning"
     }
@@ -4085,7 +4085,7 @@
     }
   },
   "_meta": {
-    "lastModified": "2027-01-01T10:41:41.787Z",
+    "lastModified": "2027-01-01T10:41:49.361Z",
     "modifiedBy": "Umut iPhone 16 Plus"
   }
 }
